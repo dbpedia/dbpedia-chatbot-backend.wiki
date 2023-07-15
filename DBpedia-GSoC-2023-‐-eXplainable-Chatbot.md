@@ -72,7 +72,10 @@ I had a meeting with my mentors where we dicussed the findings on the uptodatene
 
 <h4 id="coding_period_weeksix">Week six</h4>
 <ol>
-    
+    <li> Completed the GitHub Actions workflow file for building and deploying the application successfully. </li>
+    <li> Fixed errors related to tagging the image and pushing to DockerHub </li>
+    <li> Created new DialogFlow project to test the data, obtained HTTPS URL for webhook </li>
+    <li> Tested the HTTPS webhook URL with POST requests of intents.
 </ol>
 
 <h4 id="coding_period_weekseven">Week seven</h4>
