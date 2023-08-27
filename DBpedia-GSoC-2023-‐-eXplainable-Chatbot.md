@@ -75,34 +75,26 @@ I had a meeting with my mentors where we dicussed the findings on the uptodatene
     <li> Completed the GitHub Actions workflow file for building and deploying the application successfully. </li>
     <li> Fixed errors related to tagging the image and pushing to DockerHub </li>
     <li> Created new DialogFlow project to test the data, obtained HTTPS URL for webhook </li>
-    <li> Tested the HTTPS webhook URL with POST requests of intents.
+    <li> Tested the HTTPS webhook URL with POST requests of intents. </li>
 </ol>
 
 <h4 id="coding_period_weekseven">Week seven</h4>
 <ol>
+Updates and a discussion on what the next major task is about - creating new feature to obtain detailed explanation about how the Qanary components eventually formed the answer to the previously asked question. A high level flow of the implementation.
    
 </ol>
 
-<h4 id="coding_period_weekeight">Week eight</h4>
+<h4 id="coding_period_weekeight">Week eight - eleven</h4>
 <ol>
-    
+<li>Fixing pre-existing errors and bugs in intents that would be called before the new feature intent. Updated missing request JSONs for previous intents like askQanaryIntent, activeComponentsFromProfile etc.</li>
+<li> Resolved doubts and queries while progressing with the intent. Completed the basic intent, implemented the intent that obtainsthe graph URIs of the previously asked question.</li>
+<li>Server issues with the server of Qanary pipeline from Qanary developers - minor blocker</li>
+<li> Implemented subintent that prepends the query with respective prefixes based on the abbreviated query.</li>
+<li> Completed the subintent that queries the annotations about the actions of the component in question - for example, the resource it found, the annotation time, the confidence score of the answer obtained, the URL of the entity found, the start and end positioin of the annotation.</li>
+<li>Completed and tested the explainability feature with the new intent for the component - NED-DBpedia-Spotlight.</li>
+<li> Introduced all HOST URLs and query URLs in a new environment file and made associated code changes to use the environment variables.</li>
 </ol>
 
-
-<h4 id="coding_period_weeknine">Week nine</h4>
-<ol>
-
-</ol>
-
-<h4 id="coding_period_weekten">Week ten</h4>
-<ol>
-    
-</ol>
-
-<h4 id="coding_period_weekeleven">Week eleven</h4>
-<ol>
-    
-</ol>
 
 <h4 id="coding_period_weektwelve">Week twelve</h4>
 <ol>
