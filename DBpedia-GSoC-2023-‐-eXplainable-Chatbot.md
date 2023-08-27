@@ -98,6 +98,7 @@ Updates and a discussion on what the next major task is about - creating new fea
 
 <h4 id="coding_period_weektwelve">Week twelve</h4>
 <ol>
+Documentation for future contributors, final submission and code clean up, updating the wiki page.
 </ol>
 
 
